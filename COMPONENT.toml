@@ -7,7 +7,7 @@ description = "Accessibility tools: screen reader, magnifier, on-screen keyboard
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-accessibility-tool"]
 depends_on = []
 
 [maturity]
